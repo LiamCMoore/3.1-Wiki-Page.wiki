@@ -8,7 +8,3 @@ Team:
 ## Title of the game: Battleship
 
 Page links:
-
-## Project Description
-This game is about trying to sink the other players ships before they sink yours!
-
