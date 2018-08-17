@@ -9,6 +9,6 @@ Team:
 
 Page links:
 
-Project Description
+## Project Description
 This game is about trying to sink the other players ships before they sink yours!
 
