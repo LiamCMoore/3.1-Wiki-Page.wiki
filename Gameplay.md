@@ -1,11 +1,11 @@
 # Goal
 The player who successfully locates all their opponent’s ships first by hitting each square they occupy is the winner as all ships have been destroyed.
 
-# User Skills
--Tap on screen
--Drag and drop
--Guessing
--Strategy
+# User Skills`<br>`
+-Tap on screen`<br>`
+-Drag and drop`<br>`
+-Guessing`<br>`
+-Strategy`<br>`
 -Logical thought
 
 # Game Mechanics
