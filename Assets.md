@@ -1,6 +1,6 @@
 ## Images:
 The game will need png file images for splash screens and background images.
-e.g.
+### e.g.
 * mainMenu.png
 * menu.png
 * water.png
@@ -9,7 +9,7 @@ e.g.
 
 ## Music: 
 mp3 music files would be ideal for the music and wav files for the sound effects as they are easy to implement. 
-e.g. 
+### e.g. 
 * explosion.wav
 * missile.wav
 * miss.wav
