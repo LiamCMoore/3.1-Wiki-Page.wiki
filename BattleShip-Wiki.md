@@ -6,5 +6,3 @@ Team:
 * Ramuna Sadauskas - student id: 1625020
 
 ## Title of the game: Battleship
-
-Page links:
